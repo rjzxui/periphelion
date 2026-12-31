@@ -6,6 +6,11 @@ The project takes you from the Sun through all eight planets, combining 3D envir
 
 Rather than relying on traditional navigation and static content, the experience uses movement and interaction to guide you through space.
 
+## Preview
+
+<img width="1768" height="937" alt="image" src="https://github.com/user-attachments/assets/21dd6199-d6f0-4a15-a1d2-eb15f423bf48" />
+
+
 ## What's inside
 
 **The Journey**
