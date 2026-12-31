@@ -1,0 +1,2 @@
+{"name":"perihelion","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start"},
+"dependencies":{"next":"14.2.33","react":"18.3.1","react-dom":"18.3.1","three":"0.169.0","@react-three/fiber":"8.17.10","gsap":"3.12.5","lenis":"1.1.18","@fontsource/instrument-serif":"5.1.0","@fontsource-variable/space-grotesk":"5.1.0"}}
