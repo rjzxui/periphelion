@@ -95,10 +95,10 @@ perihelion/
 │   ├ -  globals.css
 │   ├ - layout.js
 │   | - page.js
-├── components/
+| ─ components/
 │   | -  Nav.js
 │   | -  Scene.js
-├── lib/
+| ─ lib/
 │   | - planets.js
 │   | -  store.js
 | -  package.json
